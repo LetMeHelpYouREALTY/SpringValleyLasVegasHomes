@@ -100,6 +100,65 @@ export default function Home() {
 
         <ServiceAreaMapSection />
 
+        <section
+          className="py-16 md:py-20 bg-slate-50 border-y border-slate-200"
+          aria-labelledby="about-spring-valley-heading"
+        >
+          <div className="container mx-auto px-4">
+            <div className="max-w-3xl mx-auto">
+              <h2
+                id="about-spring-valley-heading"
+                className="text-3xl md:text-4xl font-bold text-slate-900 mb-6"
+              >
+                About Spring Valley
+              </h2>
+              <p className="text-lg text-slate-700 leading-relaxed mb-4">
+                Spring Valley is an unincorporated town governed by Clark County, inside no
+                city&apos;s limits. The County created the Spring Valley Town Advisory Board on May
+                19, 1981, by Ordinance No. 748.
+              </p>
+              <p className="text-lg text-slate-700 leading-relaxed mb-6">
+                Spring Valley runs from Decatur Boulevard west to about Hualapai Way. Its north edge
+                is Sahara Avenue, dropping to Desert Inn Road west of Durango Drive, and on the west
+                side it reaches south past Warm Springs Road toward the 215.
+              </p>
+              <ul className="list-disc pl-6 space-y-3 text-slate-700 mb-6">
+                <li>
+                  Spring Valley addresses use ZIPs 89103, 89113, 89117, 89118, 89146, 89147 and
+                  89148; most are shared with neighboring areas, so check the parcel for each home.
+                </li>
+                <li>
+                  Spring Valley is not a master-planned community. Its housing includes
+                  single-family neighborhoods built from the 1970s onward, golf communities,
+                  townhomes, condos and apartments, with newer homes in the south.
+                </li>
+                <li>
+                  Desert Breeze Park, a Clark County regional park at 8275 Spring Mountain Road.
+                </li>
+                <li>
+                  James Regional Sports Park, a Clark County park on West Robindale Road.
+                </li>
+              </ul>
+              <p className="text-lg text-slate-700 leading-relaxed">
+                For street-level detail, maps, and listings across Spring Valley, see the{" "}
+                <Link
+                  href="/neighborhoods/spring-valley"
+                  className="text-blue-600 hover:text-blue-700 font-semibold"
+                >
+                  Spring Valley neighborhood guide
+                </Link>
+                .{" "}
+                <Link
+                  href="/home-valuation"
+                  className="text-blue-600 hover:text-blue-700 font-semibold"
+                >
+                  What&apos;s my Spring Valley home worth?
+                </Link>
+              </p>
+            </div>
+          </div>
+        </section>
+
         {/* Why work with Dr. Jan — copy aligned with site-config value props; details on /why-berkshire-hathaway */}
         <section className="py-16 md:py-20 bg-white" aria-labelledby="bhhs-heading">
           <div className="container mx-auto px-4">
